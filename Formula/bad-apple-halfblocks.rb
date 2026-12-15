@@ -1,8 +1,8 @@
 class BadAppleHalfblocks < Formula
   desc "8000x6000 Subpixel 8-Core Unicode Half-Block Bad Apple!! Studio"
   homepage "https://github.com"
-  url "https://github.com/Kilian-star/bad-apple-halfblocks/archive/refs/tags/v1.0.4.tar.gz"
-  sha256 "3512325a64b7caf5c7085c637bbc3b31e9270d8b831ee1007d6a847d5a0d0893"
+  url "https://github.com/Kilian-star/bad-apple-halfblocks/archive/refs/tags/v1.0.5.tar.gz"
+  sha256 "69eb8ade30e2d6d1d13ad9f2399e6b5da9765c42f9e2c7f425a147ba2db3f8b3"
   license "MIT"
 
   depends_on "uv"
